@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Analyzer",
+  "description": "Professional resume evaluation tool that provides scores, skill identification, and improvement suggestions using a keyword-based analysis engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

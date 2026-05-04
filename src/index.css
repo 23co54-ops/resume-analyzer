@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #004ac6;
+  --color-primary-dark: #003ea8;
+  --color-surface-bg: #F8FAFC;
+  --color-border-subtle: #E2E8F0;
+  --color-text-main: #1E293B;
+  --color-text-muted: #64748B;
+  
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-bg text-text-main font-sans antialiased;
+  }
+}
+
+.circular-progress {
+  transition: stroke-dashoffset 0.5s ease-in-out;
+}
